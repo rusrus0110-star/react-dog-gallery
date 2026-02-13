@@ -1,0 +1,34 @@
+ Create an application that loads and displays random dog images.
+Requirements
+
+-Create a component called DogGallery.
+-Use useState to store:
+-An array of image URLs
+-Loading state (isLoading)
+-Use useEffect for the initial data load.
+-Use axios to make requests to the Dog API.
+
+API endpoint:
+
+https://dog.ceo/api/breeds/image/random
+
+Functional Requirements
+-On initial load, fetch 3 random dog images.
+-The "Add Dog" button should add one new image to the existing array.
+-The "Refresh All" button should completely replace all images with new ones.
+-While images are loading, display the text:
+
+Loading...
+
+Acceptance Criteria
+-When the page opens, 3 dog images are displayed.
+-Clicking "Add Dog" adds a 4th image, then a 5th, and so on.
+-Clicking "Refresh All" replaces all current images with new ones.
+-While images are loading, the text "Loading..." is visible.
+-Errors are handled using try/catch.
+-Each button has its own loading indicator:
+-Separate state for adding
+-Separate state for refreshing
+-A "Clear All" button removes all images.
+-Display a counter:
+-Loaded dogs: X
